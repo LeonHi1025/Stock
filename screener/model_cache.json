@@ -2509,5 +2509,1958 @@
       }
     ],
     "ml_train_samples": 706
+  },
+  "2002.TW": {
+    "symbol": "2002.TW",
+    "updated_at": "2026-12-11 05:13:49",
+    "weights": [
+      -0.001915415299459111,
+      -0.03993530424156884,
+      0.004508481624046551,
+      -0.005219672849838974,
+      0.00020334338071611882,
+      0.01025495755682278,
+      0.045052281920568815,
+      0.01571171382342115,
+      -0.03258374077285477,
+      -0.04224816274842749,
+      0.028787084672785606,
+      0.0007853812528222865,
+      -0.001307228415331721,
+      0.004514582917369819,
+      -0.00045969967186497435,
+      0.00019154152994058427,
+      -0.0009525815030220969,
+      0.0005895918755990573
+    ],
+    "directional_accuracy": 55.7,
+    "mape_pct": 2.48,
+    "verif_samples": [
+      {
+        "test_date": "2024-03-15",
+        "actual_close_t": 23.85,
+        "predicted_t5": 23.75,
+        "actual_t5": 23.95,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 0.84
+      },
+      {
+        "test_date": "2024-04-18",
+        "actual_close_t": 24.8,
+        "predicted_t5": 24.63,
+        "actual_t5": 24.55,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 0.33
+      },
+      {
+        "test_date": "2024-05-21",
+        "actual_close_t": 24.9,
+        "predicted_t5": 24.9,
+        "actual_t5": 24.2,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 2.89
+      },
+      {
+        "test_date": "2024-06-21",
+        "actual_close_t": 23.6,
+        "predicted_t5": 23.67,
+        "actual_t5": 23.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.47
+      },
+      {
+        "test_date": "2024-07-23",
+        "actual_close_t": 23.15,
+        "predicted_t5": 23.28,
+        "actual_t5": 23.15,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.56
+      },
+      {
+        "test_date": "2024-08-26",
+        "actual_close_t": 22.35,
+        "predicted_t5": 22.33,
+        "actual_t5": 22.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 1.04
+      },
+      {
+        "test_date": "2024-09-26",
+        "actual_close_t": 21.75,
+        "predicted_t5": 21.57,
+        "actual_t5": 23.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.37
+      },
+      {
+        "test_date": "2024-11-01",
+        "actual_close_t": 22.7,
+        "predicted_t5": 22.56,
+        "actual_t5": 23.25,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 2.97
+      },
+      {
+        "test_date": "2024-12-03",
+        "actual_close_t": 21.55,
+        "predicted_t5": 21.55,
+        "actual_t5": 21.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.62
+      },
+      {
+        "test_date": "2025-01-03",
+        "actual_close_t": 19.0,
+        "predicted_t5": 19.12,
+        "actual_t5": 18.3,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 4.48
+      },
+      {
+        "test_date": "2025-02-13",
+        "actual_close_t": 21.9,
+        "predicted_t5": 21.58,
+        "actual_t5": 22.65,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 4.72
+      },
+      {
+        "test_date": "2025-03-18",
+        "actual_close_t": 24.15,
+        "predicted_t5": 23.85,
+        "actual_t5": 23.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 3.25
+      },
+      {
+        "test_date": "2025-04-21",
+        "actual_close_t": 20.0,
+        "predicted_t5": 18.95,
+        "actual_t5": 20.45,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 7.33
+      },
+      {
+        "test_date": "2025-05-22",
+        "actual_close_t": 20.45,
+        "predicted_t5": 20.36,
+        "actual_t5": 19.75,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 3.09
+      },
+      {
+        "test_date": "2025-06-24",
+        "actual_close_t": 18.9,
+        "predicted_t5": 19.09,
+        "actual_t5": 19.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.47
+      },
+      {
+        "test_date": "2025-07-24",
+        "actual_close_t": 19.65,
+        "predicted_t5": 19.94,
+        "actual_t5": 19.45,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.52
+      },
+      {
+        "test_date": "2025-08-26",
+        "actual_close_t": 20.1,
+        "predicted_t5": 20.29,
+        "actual_t5": 19.75,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.73
+      },
+      {
+        "test_date": "2025-09-25",
+        "actual_close_t": 19.65,
+        "predicted_t5": 19.41,
+        "actual_t5": 19.0,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 2.16
+      },
+      {
+        "test_date": "2025-10-31",
+        "actual_close_t": 18.6,
+        "predicted_t5": 18.51,
+        "actual_t5": 18.2,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 1.7
+      },
+      {
+        "test_date": "2025-12-02",
+        "actual_close_t": 18.85,
+        "predicted_t5": 18.97,
+        "actual_t5": 18.45,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.82
+      },
+      {
+        "test_date": "2026-01-05",
+        "actual_close_t": 18.6,
+        "predicted_t5": 18.59,
+        "actual_t5": 19.55,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 4.91
+      },
+      {
+        "test_date": "2026-02-04",
+        "actual_close_t": 20.95,
+        "predicted_t5": 20.47,
+        "actual_t5": 20.9,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 2.06
+      },
+      {
+        "test_date": "2026-03-18",
+        "actual_close_t": 19.3,
+        "predicted_t5": 18.71,
+        "actual_t5": 19.3,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 3.06
+      },
+      {
+        "test_date": "2026-04-21",
+        "actual_close_t": 19.75,
+        "predicted_t5": 19.51,
+        "actual_t5": 18.75,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 4.05
+      },
+      {
+        "test_date": "2026-05-22",
+        "actual_close_t": 18.15,
+        "predicted_t5": 18.03,
+        "actual_t5": 19.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 5.6
+      }
+    ],
+    "ml_train_samples": 705
+  },
+  "2409.TW": {
+    "symbol": "2409.TW",
+    "updated_at": "2026-12-11 05:13:50",
+    "weights": [
+      0.0008756994253560114,
+      -0.00761118148618719,
+      -0.00046538502364636136,
+      -0.012697579074307921,
+      0.04580313245533103,
+      -0.030638733724349082,
+      -0.02759330967119926,
+      -0.0847643866029037,
+      -0.03245578047632014,
+      0.04250137396621245,
+      -0.017475839033219615,
+      0.002501454872000616,
+      0.0010425038963047316,
+      0.023807620723267357,
+      7.005595405165058e-05,
+      -8.756994253337938e-05,
+      -0.002661244166276235,
+      -0.011771164207375766
+    ],
+    "directional_accuracy": 54.1,
+    "mape_pct": 4.03,
+    "verif_samples": [
+      {
+        "test_date": "2024-03-15",
+        "actual_close_t": 18.35,
+        "predicted_t5": 18.41,
+        "actual_t5": 18.4,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.05
+      },
+      {
+        "test_date": "2024-04-18",
+        "actual_close_t": 17.65,
+        "predicted_t5": 17.87,
+        "actual_t5": 17.45,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.41
+      },
+      {
+        "test_date": "2024-05-21",
+        "actual_close_t": 17.9,
+        "predicted_t5": 17.69,
+        "actual_t5": 18.3,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 3.33
+      },
+      {
+        "test_date": "2024-06-21",
+        "actual_close_t": 18.85,
+        "predicted_t5": 17.58,
+        "actual_t5": 17.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 1.24
+      },
+      {
+        "test_date": "2024-07-23",
+        "actual_close_t": 17.9,
+        "predicted_t5": 18.24,
+        "actual_t5": 17.85,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.18
+      },
+      {
+        "test_date": "2024-08-26",
+        "actual_close_t": 16.9,
+        "predicted_t5": 17.32,
+        "actual_t5": 16.35,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 5.93
+      },
+      {
+        "test_date": "2024-09-26",
+        "actual_close_t": 17.1,
+        "predicted_t5": 16.86,
+        "actual_t5": 17.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 1.4
+      },
+      {
+        "test_date": "2024-11-01",
+        "actual_close_t": 16.35,
+        "predicted_t5": 15.96,
+        "actual_t5": 16.4,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 2.68
+      },
+      {
+        "test_date": "2024-12-03",
+        "actual_close_t": 16.0,
+        "predicted_t5": 16.47,
+        "actual_t5": 15.6,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 5.58
+      },
+      {
+        "test_date": "2025-01-03",
+        "actual_close_t": 14.3,
+        "predicted_t5": 14.29,
+        "actual_t5": 13.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 3.55
+      },
+      {
+        "test_date": "2025-02-13",
+        "actual_close_t": 14.05,
+        "predicted_t5": 14.14,
+        "actual_t5": 15.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 5.73
+      },
+      {
+        "test_date": "2025-03-18",
+        "actual_close_t": 15.35,
+        "predicted_t5": 15.47,
+        "actual_t5": 14.7,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 5.24
+      },
+      {
+        "test_date": "2025-04-21",
+        "actual_close_t": 12.2,
+        "predicted_t5": 12.35,
+        "actual_t5": 12.3,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.41
+      },
+      {
+        "test_date": "2025-05-22",
+        "actual_close_t": 13.65,
+        "predicted_t5": 13.26,
+        "actual_t5": 12.85,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 3.19
+      },
+      {
+        "test_date": "2025-06-24",
+        "actual_close_t": 12.25,
+        "predicted_t5": 12.18,
+        "actual_t5": 12.25,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 0.57
+      },
+      {
+        "test_date": "2025-07-24",
+        "actual_close_t": 12.05,
+        "predicted_t5": 12.17,
+        "actual_t5": 12.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 1.42
+      },
+      {
+        "test_date": "2025-08-26",
+        "actual_close_t": 13.0,
+        "predicted_t5": 12.3,
+        "actual_t5": 12.3,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 0.0
+      },
+      {
+        "test_date": "2025-09-25",
+        "actual_close_t": 14.1,
+        "predicted_t5": 13.52,
+        "actual_t5": 13.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 2.03
+      },
+      {
+        "test_date": "2025-10-31",
+        "actual_close_t": 12.15,
+        "predicted_t5": 12.11,
+        "actual_t5": 12.0,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 0.92
+      },
+      {
+        "test_date": "2025-12-02",
+        "actual_close_t": 11.35,
+        "predicted_t5": 11.64,
+        "actual_t5": 11.3,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 3.01
+      },
+      {
+        "test_date": "2026-01-05",
+        "actual_close_t": 13.85,
+        "predicted_t5": 13.78,
+        "actual_t5": 15.3,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2026-02-04",
+        "actual_close_t": 15.15,
+        "predicted_t5": 14.65,
+        "actual_t5": 16.15,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.29
+      },
+      {
+        "test_date": "2026-03-18",
+        "actual_close_t": 16.2,
+        "predicted_t5": 15.74,
+        "actual_t5": 15.0,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 4.93
+      },
+      {
+        "test_date": "2026-04-21",
+        "actual_close_t": 18.9,
+        "predicted_t5": 18.45,
+        "actual_t5": 17.2,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 7.27
+      },
+      {
+        "test_date": "2026-05-22",
+        "actual_close_t": 22.2,
+        "predicted_t5": 24.05,
+        "actual_t5": 23.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 4.57
+      }
+    ],
+    "ml_train_samples": 705
+  },
+  "2464.TW": {
+    "symbol": "2464.TW",
+    "updated_at": "2026-12-11 05:13:51",
+    "weights": [
+      0.006271917284492827,
+      -0.005431897776486557,
+      -0.02720873990901543,
+      -0.03604545361035998,
+      -0.019774459670222178,
+      -0.008755975446414304,
+      -0.018784488565944286,
+      -0.030830296729003014,
+      0.09860622807554609,
+      0.027499423807154717,
+      -0.0015033188797889548,
+      0.0009991414562831966,
+      -0.0011811347967943266,
+      0.00790443234955872,
+      0.0,
+      -0.000627191728444525,
+      0.0037688939939202627,
+      -0.001949926135744665
+    ],
+    "directional_accuracy": 55.7,
+    "mape_pct": 5.68,
+    "verif_samples": [
+      {
+        "test_date": "2024-03-15",
+        "actual_close_t": 38.35,
+        "predicted_t5": 39.46,
+        "actual_t5": 45.85,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2024-04-18",
+        "actual_close_t": 46.4,
+        "predicted_t5": 49.01,
+        "actual_t5": 47.45,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 3.29
+      },
+      {
+        "test_date": "2024-05-21",
+        "actual_close_t": 55.8,
+        "predicted_t5": 50.51,
+        "actual_t5": 67.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2024-06-21",
+        "actual_close_t": 64.5,
+        "predicted_t5": 65.27,
+        "actual_t5": 68.8,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 5.13
+      },
+      {
+        "test_date": "2024-07-23",
+        "actual_close_t": 84.9,
+        "predicted_t5": 91.64,
+        "actual_t5": 85.2,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 7.56
+      },
+      {
+        "test_date": "2024-08-26",
+        "actual_close_t": 76.6,
+        "predicted_t5": 72.38,
+        "actual_t5": 82.0,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2024-09-26",
+        "actual_close_t": 82.9,
+        "predicted_t5": 81.38,
+        "actual_t5": 79.5,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 2.36
+      },
+      {
+        "test_date": "2024-11-01",
+        "actual_close_t": 78.6,
+        "predicted_t5": 77.41,
+        "actual_t5": 77.7,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 0.37
+      },
+      {
+        "test_date": "2024-12-03",
+        "actual_close_t": 78.0,
+        "predicted_t5": 77.36,
+        "actual_t5": 73.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 5.83
+      },
+      {
+        "test_date": "2025-01-03",
+        "actual_close_t": 82.7,
+        "predicted_t5": 79.84,
+        "actual_t5": 75.2,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 6.17
+      },
+      {
+        "test_date": "2025-02-13",
+        "actual_close_t": 79.3,
+        "predicted_t5": 80.99,
+        "actual_t5": 81.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.14
+      },
+      {
+        "test_date": "2025-03-18",
+        "actual_close_t": 77.7,
+        "predicted_t5": 81.9,
+        "actual_t5": 71.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-04-21",
+        "actual_close_t": 53.3,
+        "predicted_t5": 52.2,
+        "actual_t5": 58.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-05-22",
+        "actual_close_t": 61.1,
+        "predicted_t5": 60.6,
+        "actual_t5": 59.2,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 2.36
+      },
+      {
+        "test_date": "2025-06-24",
+        "actual_close_t": 59.4,
+        "predicted_t5": 59.74,
+        "actual_t5": 58.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 3.0
+      },
+      {
+        "test_date": "2025-07-24",
+        "actual_close_t": 58.5,
+        "predicted_t5": 58.92,
+        "actual_t5": 57.6,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.29
+      },
+      {
+        "test_date": "2025-08-26",
+        "actual_close_t": 69.9,
+        "predicted_t5": 71.7,
+        "actual_t5": 74.2,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 3.37
+      },
+      {
+        "test_date": "2025-09-25",
+        "actual_close_t": 71.3,
+        "predicted_t5": 72.71,
+        "actual_t5": 66.2,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-10-31",
+        "actual_close_t": 63.4,
+        "predicted_t5": 65.55,
+        "actual_t5": 60.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 9.07
+      },
+      {
+        "test_date": "2025-12-02",
+        "actual_close_t": 57.2,
+        "predicted_t5": 58.0,
+        "actual_t5": 60.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 3.49
+      },
+      {
+        "test_date": "2026-01-05",
+        "actual_close_t": 67.0,
+        "predicted_t5": 67.4,
+        "actual_t5": 65.8,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.43
+      },
+      {
+        "test_date": "2026-02-04",
+        "actual_close_t": 72.0,
+        "predicted_t5": 73.15,
+        "actual_t5": 71.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.88
+      },
+      {
+        "test_date": "2026-03-18",
+        "actual_close_t": 79.6,
+        "predicted_t5": 81.55,
+        "actual_t5": 74.4,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 9.61
+      },
+      {
+        "test_date": "2026-04-21",
+        "actual_close_t": 86.1,
+        "predicted_t5": 86.37,
+        "actual_t5": 106.5,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2026-05-22",
+        "actual_close_t": 144.0,
+        "predicted_t5": 147.06,
+        "actual_t5": 184.5,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 9.8
+      }
+    ],
+    "ml_train_samples": 705
+  },
+  "1303.TW": {
+    "symbol": "1303.TW",
+    "updated_at": "2026-12-11 05:13:54",
+    "weights": [
+      0.0021752350212483193,
+      -0.03677246308091982,
+      0.023375592497834965,
+      -0.019482764573619787,
+      -0.013524307084787135,
+      0.00033973326887272025,
+      -0.014124809833585647,
+      -0.06890313638006362,
+      0.057358981152324504,
+      0.017909449724116053,
+      -0.004429804507690082,
+      -0.002061554608848216,
+      0.0025215239558538404,
+      0.01647505129380241,
+      0.0005220564050968864,
+      0.0004350470042601227,
+      0.0003265507252531696,
+      -0.004171024876327939
+    ],
+    "directional_accuracy": 36.1,
+    "mape_pct": 5.52,
+    "verif_samples": [
+      {
+        "test_date": "2024-03-15",
+        "actual_close_t": 54.5,
+        "predicted_t5": 54.21,
+        "actual_t5": 54.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 1.08
+      },
+      {
+        "test_date": "2024-04-18",
+        "actual_close_t": 55.8,
+        "predicted_t5": 54.42,
+        "actual_t5": 55.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 2.47
+      },
+      {
+        "test_date": "2024-05-21",
+        "actual_close_t": 55.7,
+        "predicted_t5": 55.58,
+        "actual_t5": 54.3,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 2.36
+      },
+      {
+        "test_date": "2024-06-21",
+        "actual_close_t": 51.0,
+        "predicted_t5": 51.52,
+        "actual_t5": 49.3,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 4.5
+      },
+      {
+        "test_date": "2024-07-23",
+        "actual_close_t": 50.3,
+        "predicted_t5": 50.12,
+        "actual_t5": 49.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 0.64
+      },
+      {
+        "test_date": "2024-08-26",
+        "actual_close_t": 46.6,
+        "predicted_t5": 46.25,
+        "actual_t5": 44.4,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 4.17
+      },
+      {
+        "test_date": "2024-09-26",
+        "actual_close_t": 43.5,
+        "predicted_t5": 42.89,
+        "actual_t5": 45.45,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 5.63
+      },
+      {
+        "test_date": "2024-11-01",
+        "actual_close_t": 41.7,
+        "predicted_t5": 44.04,
+        "actual_t5": 42.85,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 2.78
+      },
+      {
+        "test_date": "2024-12-03",
+        "actual_close_t": 39.65,
+        "predicted_t5": 38.47,
+        "actual_t5": 36.7,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 4.82
+      },
+      {
+        "test_date": "2025-01-03",
+        "actual_close_t": 29.55,
+        "predicted_t5": 29.77,
+        "actual_t5": 28.3,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 5.19
+      },
+      {
+        "test_date": "2025-02-13",
+        "actual_close_t": 32.75,
+        "predicted_t5": 32.6,
+        "actual_t5": 33.45,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 2.54
+      },
+      {
+        "test_date": "2025-03-18",
+        "actual_close_t": 34.7,
+        "predicted_t5": 33.65,
+        "actual_t5": 32.05,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 4.99
+      },
+      {
+        "test_date": "2025-04-21",
+        "actual_close_t": 30.05,
+        "predicted_t5": 28.14,
+        "actual_t5": 30.45,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 7.59
+      },
+      {
+        "test_date": "2025-05-22",
+        "actual_close_t": 30.7,
+        "predicted_t5": 30.14,
+        "actual_t5": 28.65,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 5.2
+      },
+      {
+        "test_date": "2025-06-24",
+        "actual_close_t": 27.55,
+        "predicted_t5": 26.15,
+        "actual_t5": 27.6,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 5.25
+      },
+      {
+        "test_date": "2025-07-24",
+        "actual_close_t": 32.4,
+        "predicted_t5": 31.0,
+        "actual_t5": 40.95,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-08-26",
+        "actual_close_t": 44.4,
+        "predicted_t5": 45.76,
+        "actual_t5": 39.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-09-25",
+        "actual_close_t": 40.9,
+        "predicted_t5": 43.11,
+        "actual_t5": 38.55,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-10-31",
+        "actual_close_t": 41.5,
+        "predicted_t5": 42.89,
+        "actual_t5": 42.55,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.8
+      },
+      {
+        "test_date": "2025-12-02",
+        "actual_close_t": 64.4,
+        "predicted_t5": 67.06,
+        "actual_t5": 62.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 7.99
+      },
+      {
+        "test_date": "2026-01-05",
+        "actual_close_t": 55.6,
+        "predicted_t5": 53.53,
+        "actual_t5": 64.7,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2026-02-04",
+        "actual_close_t": 77.6,
+        "predicted_t5": 76.85,
+        "actual_t5": 78.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 2.47
+      },
+      {
+        "test_date": "2026-03-18",
+        "actual_close_t": 86.2,
+        "predicted_t5": 91.28,
+        "actual_t5": 76.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2026-04-21",
+        "actual_close_t": 88.4,
+        "predicted_t5": 88.17,
+        "actual_t5": 89.5,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 1.49
+      },
+      {
+        "test_date": "2026-05-22",
+        "actual_close_t": 86.7,
+        "predicted_t5": 83.94,
+        "actual_t5": 98.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      }
+    ],
+    "ml_train_samples": 705
+  },
+  "2471.TW": {
+    "symbol": "2471.TW",
+    "updated_at": "2026-12-11 05:13:56",
+    "weights": [
+      0.00032513207000789526,
+      -0.015149183940683786,
+      -0.03268379066645016,
+      0.0061924407654887,
+      0.014619132571709765,
+      0.009620934987706067,
+      -0.02839328376846377,
+      0.022904543563709648,
+      0.01688971953670133,
+      -0.05304473608549823,
+      -0.01124038469462824,
+      -0.0016443367223251079,
+      0.00112912768387199,
+      0.0074731830908536,
+      2.6010565615234472e-05,
+      0.0003251320700068246,
+      7.869017418795076e-05,
+      0.0020784586659838215
+    ],
+    "directional_accuracy": 45.9,
+    "mape_pct": 3.21,
+    "verif_samples": [
+      {
+        "test_date": "2024-03-15",
+        "actual_close_t": 61.5,
+        "predicted_t5": 63.26,
+        "actual_t5": 61.3,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 3.2
+      },
+      {
+        "test_date": "2024-04-18",
+        "actual_close_t": 57.7,
+        "predicted_t5": 58.09,
+        "actual_t5": 56.6,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.63
+      },
+      {
+        "test_date": "2024-05-21",
+        "actual_close_t": 56.2,
+        "predicted_t5": 55.95,
+        "actual_t5": 57.7,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 3.03
+      },
+      {
+        "test_date": "2024-06-21",
+        "actual_close_t": 57.8,
+        "predicted_t5": 57.84,
+        "actual_t5": 57.4,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 0.77
+      },
+      {
+        "test_date": "2024-07-23",
+        "actual_close_t": 60.4,
+        "predicted_t5": 60.23,
+        "actual_t5": 52.2,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2024-08-26",
+        "actual_close_t": 51.8,
+        "predicted_t5": 52.73,
+        "actual_t5": 51.8,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 1.8
+      },
+      {
+        "test_date": "2024-09-26",
+        "actual_close_t": 49.85,
+        "predicted_t5": 50.13,
+        "actual_t5": 48.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.52
+      },
+      {
+        "test_date": "2024-11-01",
+        "actual_close_t": 48.75,
+        "predicted_t5": 47.96,
+        "actual_t5": 48.45,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 1.01
+      },
+      {
+        "test_date": "2024-12-03",
+        "actual_close_t": 47.15,
+        "predicted_t5": 47.15,
+        "actual_t5": 53.5,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-01-03",
+        "actual_close_t": 53.1,
+        "predicted_t5": 52.61,
+        "actual_t5": 53.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 0.92
+      },
+      {
+        "test_date": "2025-02-13",
+        "actual_close_t": 60.7,
+        "predicted_t5": 61.59,
+        "actual_t5": 60.5,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 1.8
+      },
+      {
+        "test_date": "2025-03-18",
+        "actual_close_t": 58.2,
+        "predicted_t5": 63.06,
+        "actual_t5": 62.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.25
+      },
+      {
+        "test_date": "2025-04-21",
+        "actual_close_t": 58.6,
+        "predicted_t5": 61.08,
+        "actual_t5": 68.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-05-22",
+        "actual_close_t": 60.3,
+        "predicted_t5": 60.81,
+        "actual_t5": 57.2,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 6.31
+      },
+      {
+        "test_date": "2025-06-24",
+        "actual_close_t": 55.8,
+        "predicted_t5": 54.63,
+        "actual_t5": 55.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 2.1
+      },
+      {
+        "test_date": "2025-07-24",
+        "actual_close_t": 52.5,
+        "predicted_t5": 51.1,
+        "actual_t5": 53.6,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 4.66
+      },
+      {
+        "test_date": "2025-08-26",
+        "actual_close_t": 51.4,
+        "predicted_t5": 51.37,
+        "actual_t5": 50.3,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 2.13
+      },
+      {
+        "test_date": "2025-09-25",
+        "actual_close_t": 49.7,
+        "predicted_t5": 49.78,
+        "actual_t5": 50.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.64
+      },
+      {
+        "test_date": "2025-10-31",
+        "actual_close_t": 50.7,
+        "predicted_t5": 49.84,
+        "actual_t5": 49.0,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 1.71
+      },
+      {
+        "test_date": "2025-12-02",
+        "actual_close_t": 50.3,
+        "predicted_t5": 51.0,
+        "actual_t5": 49.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.2
+      },
+      {
+        "test_date": "2026-01-05",
+        "actual_close_t": 49.75,
+        "predicted_t5": 50.63,
+        "actual_t5": 52.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 2.63
+      },
+      {
+        "test_date": "2026-02-04",
+        "actual_close_t": 51.0,
+        "predicted_t5": 51.41,
+        "actual_t5": 50.7,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 1.4
+      },
+      {
+        "test_date": "2026-03-18",
+        "actual_close_t": 53.8,
+        "predicted_t5": 54.09,
+        "actual_t5": 52.4,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 3.23
+      },
+      {
+        "test_date": "2026-04-21",
+        "actual_close_t": 54.0,
+        "predicted_t5": 54.67,
+        "actual_t5": 51.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 5.34
+      },
+      {
+        "test_date": "2026-05-22",
+        "actual_close_t": 50.5,
+        "predicted_t5": 51.31,
+        "actual_t5": 51.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.41
+      }
+    ],
+    "ml_train_samples": 705
+  },
+  "1815.TWO": {
+    "symbol": "1815.TWO",
+    "updated_at": "2026-12-11 05:13:58",
+    "weights": [
+      0.005176124347313231,
+      -0.0698293302649657,
+      0.02456339117654507,
+      0.009386564831125498,
+      -0.00717277679287939,
+      -0.008607858664744901,
+      0.023845956423691392,
+      -0.021234216873956494,
+      -0.057224634811942274,
+      0.0553248772218542,
+      0.021646464327242935,
+      -0.0055660383799977925,
+      0.005358752533484543,
+      0.00019581172399905802,
+      0.00248453968639841,
+      0.0010352248693949718,
+      0.004532105644802673,
+      0.016319639554419188
+    ],
+    "directional_accuracy": 39.3,
+    "mape_pct": 6.23,
+    "verif_samples": [
+      {
+        "test_date": "2024-03-15",
+        "actual_close_t": 16.16,
+        "predicted_t5": 15.54,
+        "actual_t5": 16.21,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 4.13
+      },
+      {
+        "test_date": "2024-04-18",
+        "actual_close_t": 16.81,
+        "predicted_t5": 16.77,
+        "actual_t5": 16.07,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 4.36
+      },
+      {
+        "test_date": "2024-05-21",
+        "actual_close_t": 19.96,
+        "predicted_t5": 20.18,
+        "actual_t5": 23.3,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2024-06-21",
+        "actual_close_t": 25.75,
+        "predicted_t5": 26.34,
+        "actual_t5": 23.81,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2024-07-23",
+        "actual_close_t": 22.28,
+        "predicted_t5": 21.78,
+        "actual_t5": 22.42,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 2.85
+      },
+      {
+        "test_date": "2024-08-26",
+        "actual_close_t": 21.12,
+        "predicted_t5": 22.06,
+        "actual_t5": 21.49,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 2.65
+      },
+      {
+        "test_date": "2024-09-26",
+        "actual_close_t": 19.64,
+        "predicted_t5": 19.24,
+        "actual_t5": 22.6,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2024-11-01",
+        "actual_close_t": 21.41,
+        "predicted_t5": 21.09,
+        "actual_t5": 21.83,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 3.39
+      },
+      {
+        "test_date": "2024-12-03",
+        "actual_close_t": 25.97,
+        "predicted_t5": 27.32,
+        "actual_t5": 26.53,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 2.98
+      },
+      {
+        "test_date": "2025-01-03",
+        "actual_close_t": 24.18,
+        "predicted_t5": 24.33,
+        "actual_t5": 25.83,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 5.81
+      },
+      {
+        "test_date": "2025-02-13",
+        "actual_close_t": 31.14,
+        "predicted_t5": 31.36,
+        "actual_t5": 30.67,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.25
+      },
+      {
+        "test_date": "2025-03-18",
+        "actual_close_t": 30.34,
+        "predicted_t5": 30.51,
+        "actual_t5": 31.94,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 4.48
+      },
+      {
+        "test_date": "2025-04-21",
+        "actual_close_t": 24.79,
+        "predicted_t5": 24.37,
+        "actual_t5": 26.53,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 8.14
+      },
+      {
+        "test_date": "2025-05-22",
+        "actual_close_t": 28.56,
+        "predicted_t5": 28.4,
+        "actual_t5": 33.02,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-06-24",
+        "actual_close_t": 35.19,
+        "predicted_t5": 35.47,
+        "actual_t5": 33.54,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 5.75
+      },
+      {
+        "test_date": "2025-07-24",
+        "actual_close_t": 42.34,
+        "predicted_t5": 41.53,
+        "actual_t5": 51.37,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 9.8
+      },
+      {
+        "test_date": "2025-08-26",
+        "actual_close_t": 62.57,
+        "predicted_t5": 63.31,
+        "actual_t5": 61.06,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 3.68
+      },
+      {
+        "test_date": "2025-09-25",
+        "actual_close_t": 61.63,
+        "predicted_t5": 59.85,
+        "actual_t5": 63.89,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 6.32
+      },
+      {
+        "test_date": "2025-10-31",
+        "actual_close_t": 67.93,
+        "predicted_t5": 65.76,
+        "actual_t5": 70.57,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 6.82
+      },
+      {
+        "test_date": "2025-12-02",
+        "actual_close_t": 79.05,
+        "predicted_t5": 79.91,
+        "actual_t5": 82.95,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 3.66
+      },
+      {
+        "test_date": "2026-01-05",
+        "actual_close_t": 83.81,
+        "predicted_t5": 85.45,
+        "actual_t5": 83.05,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.89
+      },
+      {
+        "test_date": "2026-02-04",
+        "actual_close_t": 92.38,
+        "predicted_t5": 97.98,
+        "actual_t5": 92.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 6.5
+      },
+      {
+        "test_date": "2026-03-18",
+        "actual_close_t": 107.14,
+        "predicted_t5": 109.82,
+        "actual_t5": 102.86,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 6.77
+      },
+      {
+        "test_date": "2026-04-21",
+        "actual_close_t": 113.33,
+        "predicted_t5": 116.63,
+        "actual_t5": 108.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 7.89
+      },
+      {
+        "test_date": "2026-05-22",
+        "actual_close_t": 101.9,
+        "predicted_t5": 102.05,
+        "actual_t5": 100.95,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 1.09
+      }
+    ],
+    "ml_train_samples": 705
+  },
+  "2891.TW": {
+    "symbol": "2891.TW",
+    "updated_at": "2026-12-11 05:13:58",
+    "weights": [
+      0.0014453729143036854,
+      0.008392624751110274,
+      -0.014798949650102488,
+      -0.007013880423995656,
+      0.01375157794176525,
+      -0.013139010826806474,
+      0.046177706634919206,
+      0.026719349333968336,
+      -0.038597385907584,
+      0.01740491994954104,
+      0.1289015588959974,
+      -0.0016556271936911788,
+      -0.0009136905468543536,
+      -0.00044669081748182927,
+      0.00011562983320338321,
+      0.0014453729143137437,
+      -0.0016225028833300363,
+      0.0025201633335863445
+    ],
+    "directional_accuracy": 57.4,
+    "mape_pct": 2.63,
+    "verif_samples": [
+      {
+        "test_date": "2024-03-15",
+        "actual_close_t": 31.75,
+        "predicted_t5": 32.46,
+        "actual_t5": 31.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 1.76
+      },
+      {
+        "test_date": "2024-04-18",
+        "actual_close_t": 31.7,
+        "predicted_t5": 30.74,
+        "actual_t5": 31.0,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 0.84
+      },
+      {
+        "test_date": "2024-05-21",
+        "actual_close_t": 37.75,
+        "predicted_t5": 38.07,
+        "actual_t5": 36.75,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 3.59
+      },
+      {
+        "test_date": "2024-06-21",
+        "actual_close_t": 37.85,
+        "predicted_t5": 39.03,
+        "actual_t5": 37.85,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 3.12
+      },
+      {
+        "test_date": "2024-07-23",
+        "actual_close_t": 35.85,
+        "predicted_t5": 36.09,
+        "actual_t5": 35.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.53
+      },
+      {
+        "test_date": "2024-08-26",
+        "actual_close_t": 33.15,
+        "predicted_t5": 31.96,
+        "actual_t5": 33.1,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 3.44
+      },
+      {
+        "test_date": "2024-09-26",
+        "actual_close_t": 35.0,
+        "predicted_t5": 35.22,
+        "actual_t5": 34.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 0.92
+      },
+      {
+        "test_date": "2024-11-01",
+        "actual_close_t": 35.7,
+        "predicted_t5": 36.37,
+        "actual_t5": 36.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 1.44
+      },
+      {
+        "test_date": "2024-12-03",
+        "actual_close_t": 39.0,
+        "predicted_t5": 39.78,
+        "actual_t5": 39.1,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 1.74
+      },
+      {
+        "test_date": "2025-01-03",
+        "actual_close_t": 39.0,
+        "predicted_t5": 39.32,
+        "actual_t5": 38.55,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 2.0
+      },
+      {
+        "test_date": "2025-02-13",
+        "actual_close_t": 40.5,
+        "predicted_t5": 40.69,
+        "actual_t5": 40.2,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 1.22
+      },
+      {
+        "test_date": "2025-03-18",
+        "actual_close_t": 40.3,
+        "predicted_t5": 39.9,
+        "actual_t5": 40.25,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 0.87
+      },
+      {
+        "test_date": "2025-04-21",
+        "actual_close_t": 36.3,
+        "predicted_t5": 36.39,
+        "actual_t5": 38.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 4.24
+      },
+      {
+        "test_date": "2025-05-22",
+        "actual_close_t": 42.9,
+        "predicted_t5": 43.24,
+        "actual_t5": 40.85,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 5.85
+      },
+      {
+        "test_date": "2025-06-24",
+        "actual_close_t": 43.75,
+        "predicted_t5": 43.71,
+        "actual_t5": 44.0,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 0.66
+      },
+      {
+        "test_date": "2025-07-24",
+        "actual_close_t": 42.95,
+        "predicted_t5": 43.44,
+        "actual_t5": 41.25,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 5.31
+      },
+      {
+        "test_date": "2025-08-26",
+        "actual_close_t": 42.0,
+        "predicted_t5": 42.53,
+        "actual_t5": 42.0,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 1.26
+      },
+      {
+        "test_date": "2025-09-25",
+        "actual_close_t": 42.5,
+        "predicted_t5": 42.94,
+        "actual_t5": 42.35,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔻跌",
+        "is_hit": false,
+        "error_pct": 1.39
+      },
+      {
+        "test_date": "2025-10-31",
+        "actual_close_t": 41.85,
+        "predicted_t5": 42.07,
+        "actual_t5": 41.9,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 0.41
+      },
+      {
+        "test_date": "2025-12-02",
+        "actual_close_t": 44.1,
+        "predicted_t5": 44.25,
+        "actual_t5": 44.95,
+        "pred_dir": "🔺看漲",
+        "actual_dir": "🔺漲",
+        "is_hit": true,
+        "error_pct": 1.56
+      },
+      {
+        "test_date": "2026-01-05",
+        "actual_close_t": 49.9,
+        "predicted_t5": 49.87,
+        "actual_t5": 50.0,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 0.26
+      },
+      {
+        "test_date": "2026-02-04",
+        "actual_close_t": 51.2,
+        "predicted_t5": 50.56,
+        "actual_t5": 52.2,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 3.14
+      },
+      {
+        "test_date": "2026-03-18",
+        "actual_close_t": 53.3,
+        "predicted_t5": 53.0,
+        "actual_t5": 52.8,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔻跌",
+        "is_hit": true,
+        "error_pct": 0.38
+      },
+      {
+        "test_date": "2026-04-21",
+        "actual_close_t": 53.0,
+        "predicted_t5": 52.17,
+        "actual_t5": 53.3,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 2.12
+      },
+      {
+        "test_date": "2026-05-22",
+        "actual_close_t": 57.6,
+        "predicted_t5": 57.22,
+        "actual_t5": 60.5,
+        "pred_dir": "🔻看跌",
+        "actual_dir": "🔺漲",
+        "is_hit": false,
+        "error_pct": 5.42
+      }
+    ],
+    "ml_train_samples": 705
   }
 }
