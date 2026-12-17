@@ -5760,16 +5760,34 @@
     "industry": "半導體業"
   },
   {
+    "symbol": "7843.TW",
+    "name": "英柏得",
+    "market": "上市",
+    "industry": "半導體業"
+  },
+  {
     "symbol": "7855.TW",
     "name": "和運租車",
     "market": "上市",
     "industry": "其他業"
   },
   {
+    "symbol": "7861.TW",
+    "name": "貝爾威勒",
+    "market": "上市",
+    "industry": "電子零組件業"
+  },
+  {
     "symbol": "7867.TW",
     "name": "特力屋",
     "market": "上市",
     "industry": "居家生活"
+  },
+  {
+    "symbol": "7901.TW",
+    "name": "大大寬頻",
+    "market": "上市",
+    "industry": "通信網路業"
   },
   {
     "symbol": "8011.TW",
@@ -8426,6 +8444,12 @@
   {
     "symbol": "4563.TWO",
     "name": "百德",
+    "market": "上櫃",
+    "industry": "電機機械"
+  },
+  {
+    "symbol": "4565.TWO",
+    "name": "宏偉",
     "market": "上櫃",
     "industry": "電機機械"
   },
@@ -11154,6 +11178,12 @@
     "industry": "居家生活"
   },
   {
+    "symbol": "7801.TWO",
+    "name": "華芸科技",
+    "market": "上櫃",
+    "industry": "資訊服務業"
+  },
+  {
     "symbol": "7805.TWO",
     "name": "威聯通",
     "market": "上櫃",
@@ -11236,6 +11266,12 @@
     "name": "宏于電機",
     "market": "上櫃",
     "industry": "電機機械"
+  },
+  {
+    "symbol": "7872.TWO",
+    "name": "登豐",
+    "market": "上櫃",
+    "industry": "半導體業"
   },
   {
     "symbol": "7889.TWO",
