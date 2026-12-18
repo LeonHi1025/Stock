@@ -1602,12 +1602,6 @@
     "industry": "電子零組件業"
   },
   {
-    "symbol": "2314.TW",
-    "name": "台揚",
-    "market": "上市",
-    "industry": "通信網路業"
-  },
-  {
     "symbol": "2316.TW",
     "name": "楠梓電",
     "market": "上市",
@@ -3817,7 +3811,7 @@
   },
   {
     "symbol": "3708.TW",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "上市",
     "industry": "綠能環保"
   },
