@@ -10374,6 +10374,12 @@
     "industry": "電子零組件業"
   },
   {
+    "symbol": "6599.TWO",
+    "name": "普達系統",
+    "market": "上櫃",
+    "industry": "電腦及週邊設備業"
+  },
+  {
     "symbol": "6603.TWO",
     "name": "富強鑫",
     "market": "上櫃",
@@ -11136,6 +11142,12 @@
     "industry": "觀光餐旅"
   },
   {
+    "symbol": "7762.TWO",
+    "name": "吉晟生",
+    "market": "上櫃",
+    "industry": "生技醫療業"
+  },
+  {
     "symbol": "7767.TWO",
     "name": "仁大資訊",
     "market": "上櫃",
@@ -11272,6 +11284,12 @@
     "name": "登豐",
     "market": "上櫃",
     "industry": "半導體業"
+  },
+  {
+    "symbol": "7881.TWO",
+    "name": "科明",
+    "market": "上櫃",
+    "industry": "生技醫療業"
   },
   {
     "symbol": "7889.TWO",
